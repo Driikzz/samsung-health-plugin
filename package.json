@@ -1,5 +1,5 @@
 {
-  "name": "react-native-samsung-health",
+  "name": "driikzz@/react-native-samsung-health",
   "version": "1.0.0",
   "description": "React Native bridge for Samsung Health — read steps, step history, and exercise data on Android",
   "main": "src/index.ts",
