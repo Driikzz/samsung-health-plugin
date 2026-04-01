@@ -1,0 +1,72 @@
+def safeExtGet(prop, fallback) {
+    rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    namespace 'com.reactnativesamsunghealth'
+    compileSdkVersion safeExtGet('compileSdkVersion', 34).toInteger()
+
+    defaultConfig {
+        minSdkVersion safeExtGet('minSdkVersion', 29)
+        targetSdkVersion safeExtGet('targetSdkVersion', 34).toInteger()
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+}
+
+// Inject the local Maven repo into all projects so the consuming app can also resolve the AAR
+rootProject.allprojects {
+    repositories {
+        maven {
+            url "${rootProject.projectDir}/../node_modules/react-native-samsung-health/android/maven"
+        }
+    }
+}
+
+repositories {
+    maven {
+        url "${project.projectDir}/maven"
+    }
+    google()
+    mavenCentral()
+    maven {
+        url "$rootDir/../node_modules/react-native/android"
+    }
+}
+
+dependencies {
+    // Samsung Health SDK resolved from the local Maven repo in android/maven/
+    implementation 'com.samsung.health:samsung-health-data-api:1.0.0'
+
+    //noinspection GradleDynamicVersion
+    implementation 'com.facebook.react:react-native:+'
+
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3'
+
+    // Required: Samsung Health SDK uses @Parcelize internally — this provides the runtime classes
+    implementation "org.jetbrains.kotlin:kotlin-parcelize-runtime:${safeExtGet('kotlinVersion', '2.1.20')}"
+
+    // Required: Samsung Health SDK uses Gson internally for exercise data serialization
+    implementation 'com.google.code.gson:gson:2.10.1'
+}

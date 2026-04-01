@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required by Samsung Health SDK to read step count and exercise data -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- Required on Android 11+ for package visibility to detect Samsung Health app -->
+    <queries>
+        <package android:name="com.sec.android.app.shealth" />
+    </queries>
+
+</manifest>

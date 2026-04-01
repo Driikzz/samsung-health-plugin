@@ -1,0 +1,26 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:2:1-12:12
+INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:2:1-12:12
+	package
+		INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.ACTIVITY_RECOGNITION
+ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:5:22-76
+queries
+ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:8:5-10:15
+package#com.sec.android.app.shealth
+ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:9:9-63
+	android:name
+		ADDED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml:9:18-60
+uses-sdk
+INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml
+INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/remi/Desktop/SamsungHealthTest/node_modules/react-native-samsung-health/android/src/main/AndroidManifest.xml

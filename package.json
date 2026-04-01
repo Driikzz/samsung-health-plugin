@@ -1,0 +1,36 @@
+{
+  "name": "react-native-samsung-health",
+  "version": "1.0.0",
+  "description": "React Native bridge for Samsung Health — read steps, step history, and exercise data on Android",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "android/build.gradle",
+    "android/maven/",
+    "android/src/",
+    "src/",
+    "react-native.config.js"
+  ],
+  "keywords": [
+    "react-native",
+    "android",
+    "samsung",
+    "samsung-health",
+    "health",
+    "fitness",
+    "steps",
+    "exercise"
+  ],
+  "author": "Remi",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": ">=0.60.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "19.1.0",
+    "react-native": "^0.81.0",
+    "typescript": "^5.8.0"
+  }
+}
